@@ -3,3 +3,9 @@ requests
 beautifulsoup4
 markdownify
 python-dotenv
+faiss-cpu
+numpy
+neo4j
+openai
+ddgs
+rank-bm25
