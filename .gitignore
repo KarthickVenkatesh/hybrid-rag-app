@@ -1,1 +1,7 @@
 .env
+*.pyc
+*.bin
+*.npy
+*.faiss 
+*.index
+*.sqlite3
