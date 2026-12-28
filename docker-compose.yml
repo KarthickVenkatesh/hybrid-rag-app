@@ -1,0 +1,12 @@
+services:
+  hybrid-rag:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./indexes:/app/indexes
+      - ./README.md:/app/README.md
+    restart: unless-stopped
