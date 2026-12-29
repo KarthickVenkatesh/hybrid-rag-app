@@ -1,4 +1,3 @@
-```markdown
 # Hybrid RAG + KRAG Assistant
 
 A modular, Windows-friendly Hybrid RAG + Knowledge Graph RAG (KRAG) application built with Streamlit, OpenAI, **FAISS + BM25 + Reciprocal Rank Fusion (RRF) + Re-ranking**, **Neo4j AuraDB**, and **DuckDuckGo Web Search (`ddgs`)** with automatic fallback.
@@ -182,7 +181,5 @@ python -c "from dotenv import load_dotenv; load_dotenv(); from src.rag_index imp
 
 * **In-context query:** Top `score` (`rerank_score`) should sit high (e.g., `0.7–1.0`), keeping `auto_web_fallback` off.
 * **Out-of-context query:** `score` should sit low (e.g., `0.0–0.1`), triggering `WEB_FALLBACK`.
-
-```
 
 ```
